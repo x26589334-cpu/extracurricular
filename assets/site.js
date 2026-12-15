@@ -51,19 +51,9 @@ function submitApplyForm(){
     '희망 과목: ' + subject + '\n' +
     '남기신 말씀: ' + (message || '(없음)');
 
-  if(window.emailjs){
-    emailjs.send('service_ldp43b2', 'template_wnwb8ba', {
-      student_name: name,
-      phone: phone,
-      grade: grade,
-      subject: subject,
-      message: message || '(없음)'
-    }).catch(function(err){ console.error('EmailJS send failed:', err); });
-  }
-
-  fetch('https://script.google.com/macros/s/AKfycbwOqTTLkqZ_frFyT6N0QcjYZT3jsG0puhq9wRmrQSPxhFgn0fXET3AoGVj4PiHMNHcg/exec', {
-    method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
-    body: JSON.stringify({ site: '1등급만들기', name: name, phone: phone, grade: grade, subject: subject, message: message || '(없음)' })
+  fetch('https://script.google.com/macros/s/AKfycbznAb0ZOODlNp-ckR5fvkqtVQijwuJ9Gl0G4KxDrfp-K7zM4fcfMMp5qDhAbwNkvYQG/exec', {
+    method: 'POST', mode: 'no-cors',
+    body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','1등급만들기');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('학년',o.grade||'');p.set('과목',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '1등급만들기', name: name, phone: phone, grade: grade, subject: subject, message: message || '(없음)' })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
   if(navigator.clipboard && navigator.clipboard.writeText){
@@ -147,19 +137,9 @@ function submitHelpForm(){
     '학교: ' + school.value.trim() + '\n' +
     '주소: ' + address.value.trim();
 
-  if(window.emailjs){
-    emailjs.send('service_ldp43b2', 'template_wnwb8ba', {
-      student_name: name.value.trim(),
-      phone: phone.value.trim(),
-      grade: helpSelectedGrade,
-      subject: helpSelectedSubject,
-      message: '[1등급만들기] ' + messageVal
-    }).catch(function(err){ console.error('EmailJS send failed:', err); });
-  }
-
-  fetch('https://script.google.com/macros/s/AKfycbwOqTTLkqZ_frFyT6N0QcjYZT3jsG0puhq9wRmrQSPxhFgn0fXET3AoGVj4PiHMNHcg/exec', {
-    method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
-    body: JSON.stringify({ site: '1등급만들기', name: name.value.trim(), phone: phone.value.trim(), grade: helpSelectedGrade, subject: helpSelectedSubject, message: messageVal })
+  fetch('https://script.google.com/macros/s/AKfycbznAb0ZOODlNp-ckR5fvkqtVQijwuJ9Gl0G4KxDrfp-K7zM4fcfMMp5qDhAbwNkvYQG/exec', {
+    method: 'POST', mode: 'no-cors',
+    body: (function(o){var p=new URLSearchParams();p.set('sheet','인수사이트');p.set('사이트','1등급만들기');p.set('_form','상담신청');p.set('이름',o.name||'');p.set('연락처',o.phone||'');p.set('학년',o.grade||'');p.set('과목',o.subject||'');p.set('내용',o.message||'');p.set('신청페이지',location.href);return p;})({ site: '1등급만들기', name: name.value.trim(), phone: phone.value.trim(), grade: helpSelectedGrade, subject: helpSelectedSubject, message: messageVal })
   }).catch(function(err){ console.error('구글시트 전송 실패:', err); });
 
   const step2 = document.getElementById('helpStep2');
