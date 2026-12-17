@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://extracurricular.co.kr/sitemap.xml
 Sitemap: https://extracurricular.co.kr/sitemap-areas.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools.xml
