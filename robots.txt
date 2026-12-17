@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://extracurricular.co.kr/sitemap.xml
 Sitemap: https://extracurricular.co.kr/sitemap-areas.xml
 Sitemap: https://extracurricular.co.kr/sitemap-schools.xml
+#DaumWebMasterTool:5629dc6ebe704ab5db73827f2b7f4eaa6b729497092aa356ec4ace860f423216:NL+/hHI9BCi+CkEzk7qTug==
