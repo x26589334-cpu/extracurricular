@@ -27,4 +27,15 @@ footer.qf .qf-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:
 footer.qf .qf-kw{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
 footer.qf .qf-kw p{font-size:13px;color:#8d95a3;margin:0 0 6px}
 footer.qf .qf-kw b{color:#c9ced8;margin-right:8px;font-weight:700}
+/* 지역 페이지 관련 페이지 칸 (메뉴정리.js) */
+section.qr{padding:48px 0;background:transparent}
+section.qr .qr-in{max-width:1080px;margin:0 auto;padding:0 24px}
+section.qr h2{font-size:22px;font-weight:800;margin:0 0 20px}
+section.qr .qr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+section.qr .qr-g{border:1px solid rgba(127,127,127,.25);border-radius:14px;padding:18px 18px 12px}
+section.qr h3{font-size:15px;font-weight:700;margin:0 0 12px}
+section.qr .qr-g a{display:inline-block;margin:0 6px 8px 0;padding:6px 11px;border-radius:999px;background:rgba(127,127,127,.1);color:inherit;font-size:13.5px;text-decoration:none;line-height:1.4}
+section.qr .qr-g a:hover{background:rgba(127,127,127,.2)}
+section.qr .qr-more{margin:18px 0 0;font-size:14px}
+section.qr .qr-more a{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:760px){footer.qf .qf-grid{grid-template-columns:1fr 1fr;gap:24px}footer.qf .qf-grid>div:first-child{grid-column:1/-1}}
