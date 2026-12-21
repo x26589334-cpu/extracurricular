@@ -1,0 +1,30 @@
+/* 얇은 머리용 메뉴 (메뉴정리.js) */
+.qn-links{display:flex;align-items:center;gap:18px;margin-left:auto;margin-right:14px;font-size:14px;font-weight:600;white-space:nowrap}
+.qn-links a{color:inherit;opacity:.82;text-decoration:none}
+.qn-links a:hover{opacity:1}
+.qn-burger{display:none;flex-direction:column;justify-content:center;gap:4px;width:40px;height:40px;margin-left:8px;border:0;background:transparent;cursor:pointer;color:inherit;padding:0 9px;flex-shrink:0}
+.qn-burger span{display:block;height:2px;border-radius:2px;background:currentColor}
+.qn-panel{display:none;background:#fff;border-top:1px solid rgba(0,0,0,.08);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+.qn-panel.open{display:block}
+.qn-panel a{display:block;padding:14px 22px;border-bottom:1px solid rgba(0,0,0,.06);color:#1b1f2a;font-size:15px;font-weight:600;text-decoration:none}
+.qn-q{white-space:nowrap}
+nav.top .qn-links a,nav.top .qn-burger{color:#fff}
+@media(max-width:1000px){.qn-links{gap:13px;font-size:13px}}
+@media(max-width:900px){.qn-links{display:none}.qn-burger{display:flex}.qn-has>*:first-child{margin-right:auto}}
+@media(max-width:420px){.qn-q{padding:8px 12px!important;font-size:13px!important}}
+/* 화면 아래 고정 상담 줄은 휴대폰에서만 (PC 에서 늘 떠 있던 것 정리) */
+@media(min-width:901px){.mobile-cta-bar{display:none!important}}
+/* 얇은 쪽 꼬리말 (메뉴정리.js) — 홈 꼬리말과 같은 내용: 소개·바로가기·상담 */
+footer.qf{display:block;background:#161c27;color:#c9ced8;padding:48px 0 28px;margin:0;text-align:left;font-size:14px;line-height:1.7;border:0}
+footer.qf .qf-in{max-width:1180px;margin:0 auto;padding:0 24px}
+footer.qf .qf-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer.qf .qf-logo{color:#fff;font-size:18px;font-weight:800;margin:0 0 10px}
+footer.qf p{margin:0;color:#a9b0bd;font-size:14px}
+footer.qf h4{color:#fff;font-size:14px;font-weight:700;margin:0 0 12px}
+footer.qf .qf-col a{display:block;color:#c9ced8;text-decoration:none;margin:0 0 7px;font-size:14px}
+footer.qf .qf-col a:hover{color:#fff}
+footer.qf .qf-bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;font-size:13px;color:#8d95a3}
+footer.qf .qf-kw{margin-top:28px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12)}
+footer.qf .qf-kw p{font-size:13px;color:#8d95a3;margin:0 0 6px}
+footer.qf .qf-kw b{color:#c9ced8;margin-right:8px;font-weight:700}
+@media(max-width:760px){footer.qf .qf-grid{grid-template-columns:1fr 1fr;gap:24px}footer.qf .qf-grid>div:first-child{grid-column:1/-1}}
