@@ -16,3 +16,4 @@
     if (!a) return; e.preventDefault(); ChannelIO("showMessenger");
   });
 })();
+/*qp*/(function(){var s=document.createElement("script");s.src="/assets/quick.js?v=20261222b";s.defer=true;document.head.appendChild(s);})();/*/qp*/
