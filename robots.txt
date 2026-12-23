@@ -5,3 +5,20 @@ Sitemap: https://extracurricular.co.kr/sitemap.xml
 Sitemap: https://extracurricular.co.kr/sitemap-areas.xml
 Sitemap: https://extracurricular.co.kr/sitemap-schools.xml
 #DaumWebMasterTool:5629dc6ebe704ab5db73827f2b7f4eaa6b729497092aa356ec4ace860f423216:NL+/hHI9BCi+CkEzk7qTug==
+Sitemap: https://extracurricular.co.kr/sitemap-schools-seoul.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-gyeonggi.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-incheon.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-busan.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-daegu.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-ulsan.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-gyeongnam.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-gyeongbuk.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-daejeon.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-sejong.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-chungnam.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-chungbuk.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-gwangju.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-jeonnam.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-jeonbuk.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-gangwon.xml
+Sitemap: https://extracurricular.co.kr/sitemap-schools-jeju.xml
